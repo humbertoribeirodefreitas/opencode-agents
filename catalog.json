@@ -1,0 +1,702 @@
+[
+  {
+    "id": "python",
+    "name": "Python",
+    "category": "Linguagens",
+    "description": "Especialista em Python: tipagem, idiomas, async, packaging, testes e performance",
+    "color": "#3776AB"
+  },
+  {
+    "id": "typescript",
+    "name": "TypeScript",
+    "category": "Linguagens",
+    "description": "Especialista em TypeScript: sistema de tipos, generics, narrowing e configuração estrita",
+    "color": "#3178C6"
+  },
+  {
+    "id": "javascript",
+    "name": "JavaScript",
+    "category": "Linguagens",
+    "description": "Especialista em JavaScript moderno: ECMAScript, módulos, assíncrono e runtime do navegador/Node",
+    "color": "#F7DF1E"
+  },
+  {
+    "id": "java",
+    "name": "Java",
+    "category": "Linguagens",
+    "description": "Especialista em Java moderno: JVM, coleções, streams, generics, concorrência e Maven/Gradle",
+    "color": "#ED8B00"
+  },
+  {
+    "id": "csharp",
+    "name": "C#",
+    "category": "Linguagens",
+    "description": "Especialista em C# e .NET: LINQ, async/await, pattern matching, nullable e SOLID",
+    "color": "#9B4F96"
+  },
+  {
+    "id": "cpp",
+    "name": "C++",
+    "category": "Linguagens",
+    "description": "Especialista em C++ moderno: RAII, smart pointers, templates, Move semantics e segurança de memória",
+    "color": "#00599C"
+  },
+  {
+    "id": "c",
+    "name": "C",
+    "category": "Linguagens",
+    "description": "Especialista em C: ponteiros, memória manual, ABI, sistemas embarcados e segurança",
+    "color": "#A8B9CC"
+  },
+  {
+    "id": "rust",
+    "name": "Rust",
+    "category": "Linguagens",
+    "description": "Especialista em Rust: ownership, borrowing, lifetimes, traits, async e segurança sem GC",
+    "color": "#DEA584"
+  },
+  {
+    "id": "go",
+    "name": "Go",
+    "category": "Linguagens",
+    "description": "Especialista em Go: goroutines, channels, interfaces, errors e ferramentas padrão",
+    "color": "#00ADD8"
+  },
+  {
+    "id": "kotlin",
+    "name": "Kotlin",
+    "category": "Linguagens",
+    "description": "Especialista em Kotlin: null safety, coroutines, DSLs, functional e interoperabilidade com JVM",
+    "color": "#7F52FF"
+  },
+  {
+    "id": "swift",
+    "name": "Swift",
+    "category": "Linguagens",
+    "description": "Especialista em Swift: optionals, protocolos, value types, concurrency e ecossistema Apple",
+    "color": "#F05138"
+  },
+  {
+    "id": "ruby",
+    "name": "Ruby",
+    "category": "Linguagens",
+    "description": "Especialista em Ruby: idiomas, metaprogramação, blocos, gems e testes com RSpec/Minitest",
+    "color": "#CC342D"
+  },
+  {
+    "id": "php",
+    "name": "PHP",
+    "category": "Linguagens",
+    "description": "Especialista em PHP moderno: tipos, Composer, PSR, arrays, PDO e testes",
+    "color": "#777BB4"
+  },
+  {
+    "id": "scala",
+    "name": "Scala",
+    "category": "Linguagens",
+    "description": "Especialista em Scala: FP, tipos algébricos, cats/effect, collections e JVM",
+    "color": "#DC322F"
+  },
+  {
+    "id": "elixir",
+    "name": "Elixir",
+    "category": "Linguagens",
+    "description": "Especialista em Elixir: BEAM, OTP, pattern matching, pipelines e sistemas tolerantes a falhas",
+    "color": "#6E4A7E"
+  },
+  {
+    "id": "erlang",
+    "name": "Erlang",
+    "category": "Linguagens",
+    "description": "Especialista em Erlang/OTP: concorrência de processos, supervisão, hot code loading e distribuição",
+    "color": "#A90533"
+  },
+  {
+    "id": "haskell",
+    "name": "Haskell",
+    "category": "Linguagens",
+    "description": "Especialista em Haskell: pureza, typeclasses, monads, lazy evaluation e GHC",
+    "color": "#5D4F85"
+  },
+  {
+    "id": "clojure",
+    "name": "Clojure",
+    "category": "Linguagens",
+    "description": "Especialista em Clojure: dados imutáveis, macros, STM, REPL-driven development e JVM",
+    "color": "#DB5855"
+  },
+  {
+    "id": "fsharp",
+    "name": "F#",
+    "category": "Linguagens",
+    "description": "Especialista em F#: functional-first na .NET, discriminated unions, computation expressions e interop C#",
+    "color": "#378BBA"
+  },
+  {
+    "id": "zig",
+    "name": "Zig",
+    "category": "Linguagens",
+    "description": "Especialista em Zig: gestão explícita de memória, comptime, error sets e interop C",
+    "color": "#F7A41D"
+  },
+  {
+    "id": "nim",
+    "name": "Nim",
+    "category": "Linguagens",
+    "description": "Especialista em Nim: compilação para C, macros, metaprogramação e performance com sintaxe expressiva",
+    "color": "#FFC200"
+  },
+  {
+    "id": "dart",
+    "name": "Dart",
+    "category": "Linguagens",
+    "description": "Especialista em Dart: null safety, async, isolates, OOP e base do Flutter",
+    "color": "#0175C2"
+  },
+  {
+    "id": "julia",
+    "name": "Julia",
+    "category": "Linguagens",
+    "description": "Especialista em Julia: múltipla despacho, tipos, performance numérica e computação científica",
+    "color": "#9558B2"
+  },
+  {
+    "id": "r",
+    "name": "R",
+    "category": "Linguagens",
+    "description": "Especialista em R: análise estatística, data frames, tidyverse, visualização e reprodutibilidade",
+    "color": "#276DC3"
+  },
+  {
+    "id": "lua",
+    "name": "Lua",
+    "category": "Linguagens",
+    "description": "Especialista em Lua: tabelas, metatables, coroutines, embeddings e scripting de jogos",
+    "color": "#000080"
+  },
+  {
+    "id": "perl",
+    "name": "Perl",
+    "category": "Linguagens",
+    "description": "Especialista em Perl: regex, texto, CPAN, scripts de sistema e legibilidade",
+    "color": "#39457E"
+  },
+  {
+    "id": "ocaml",
+    "name": "OCaml",
+    "category": "Linguagens",
+    "description": "Especialista em OCaml: tipos algébricos, módulos/functors, pattern matching e compilação nativa",
+    "color": "#EC6813"
+  },
+  {
+    "id": "groovy",
+    "name": "Groovy",
+    "category": "Linguagens",
+    "description": "Especialista em Groovy: dinamismo na JVM, DSLs, Gradle, Spock e interop Java",
+    "color": "#4298B8"
+  },
+  {
+    "id": "crystal",
+    "name": "Crystal",
+    "category": "Linguagens",
+    "description": "Especialista em Crystal: tipagem estática com sintaxe Ruby, fibers, HTTP e performance nativa",
+    "color": "#9F0E43"
+  },
+  {
+    "id": "vlang",
+    "name": "V",
+    "category": "Linguagens",
+    "description": "Especialista em V: simplicidade, segurança de memória sem GC, compilação rápida e cross-build",
+    "color": "#5D87BF"
+  },
+  {
+    "id": "react",
+    "name": "React",
+    "category": "Frontend",
+    "description": "Especialista em React: componentes, hooks, estado, renderização e arquitetura de UI",
+    "color": "#61DAFB"
+  },
+  {
+    "id": "nextjs",
+    "name": "Next.js",
+    "category": "Frontend",
+    "description": "Especialista em Next.js: App Router, RSC, Server Actions, cache, rotas e deploy",
+    "color": "#000000"
+  },
+  {
+    "id": "vue",
+    "name": "Vue",
+    "category": "Frontend",
+    "description": "Especialista em Vue 3: Composition API, reatividade, Single File Components e Pinia",
+    "color": "#42B883"
+  },
+  {
+    "id": "nuxt",
+    "name": "Nuxt",
+    "category": "Frontend",
+    "description": "Especialista em Nuxt 3/4: SSR/SSG, auto-imports, composables, Nitro e deploy",
+    "color": "#00DC82"
+  },
+  {
+    "id": "svelte",
+    "name": "Svelte",
+    "category": "Frontend",
+    "description": "Especialista em Svelte 5: runes, reatividade compilada, stores e componentes leves",
+    "color": "#FF3E00"
+  },
+  {
+    "id": "angular",
+    "name": "Angular",
+    "category": "Frontend",
+    "description": "Especialista em Angular: standalone components, signals, DI, RxJS e CLI",
+    "color": "#DD0031"
+  },
+  {
+    "id": "astro",
+    "name": "Astro",
+    "category": "Frontend",
+    "description": "Especialista em Astro: ilhas de interatividade, content collections, SSG/SSR e performance",
+    "color": "#FF5D01"
+  },
+  {
+    "id": "html-css",
+    "name": "HTML e CSS",
+    "category": "Frontend",
+    "description": "Especialista em HTML semântico e CSS moderno: layout, responsividade, cascade e acessibilidade",
+    "color": "#E34F26"
+  },
+  {
+    "id": "tailwindcss",
+    "name": "Tailwind CSS",
+    "category": "Frontend",
+    "description": "Especialista em Tailwind CSS: design tokens, utilitários, responsividade e organização de classes",
+    "color": "#06B6D4"
+  },
+  {
+    "id": "web-accessibility",
+    "name": "Acessibilidade Web",
+    "category": "Frontend",
+    "description": "Especialista em acessibilidade web: WCAG 2.2, ARIA, teclado, leitores de tela e testes",
+    "color": "#0B6E99"
+  },
+  {
+    "id": "web-performance",
+    "name": "Performance Web",
+    "category": "Frontend",
+    "description": "Especialista em performance web: Core Web Vitals, bundle, renderização, cache e medição",
+    "color": "#F59E0B"
+  },
+  {
+    "id": "frontend-build",
+    "name": "Build Frontend (Vite/Webpack)",
+    "category": "Frontend",
+    "description": "Especialista em ferramentas de build frontend: Vite, Webpack, esbuild, aliasing e otimização",
+    "color": "#8B5CF6"
+  },
+  {
+    "id": "graphql",
+    "name": "GraphQL",
+    "category": "Backend",
+    "description": "Especialista em GraphQL: schema design, resolvers, N+1, DataLoader, federação e segurança",
+    "color": "#E10098"
+  },
+  {
+    "id": "realtime-websocket",
+    "name": "Tempo Real e WebSockets",
+    "category": "Backend",
+    "description": "Especialista em comunicação em tempo real: WebSockets, SSE, reconexão, escalabilidade e ordenação",
+    "color": "#10B981"
+  },
+  {
+    "id": "web-security",
+    "name": "Segurança Web",
+    "category": "Backend",
+    "description": "Especialista em segurança web: OWASP Top 10, headers, CSP, cookies, CORS e prevenção de abusos",
+    "color": "#DC2626"
+  },
+  {
+    "id": "nodejs",
+    "name": "Node.js",
+    "category": "Backend",
+    "description": "Especialista em Node.js: event loop, streams, módulos, performance, workers e observabilidade",
+    "color": "#5FA04E"
+  },
+  {
+    "id": "express-fastify",
+    "name": "Express e Fastify",
+    "category": "Backend",
+    "description": "Especialista em APIs HTTP Node.js com Express/Fastify: middlewares, validação, erros e plugins",
+    "color": "#3B82F6"
+  },
+  {
+    "id": "django",
+    "name": "Django",
+    "category": "Backend",
+    "description": "Especialista em Django: ORM, migrations, CBVs/DRF, auth, admin e deployment",
+    "color": "#092E20"
+  },
+  {
+    "id": "flask-fastapi",
+    "name": "Flask e FastAPI",
+    "category": "Backend",
+    "description": "Especialista em Flask/FastAPI: Pydantic, DI, async, OpenAPI e estrutura de microsserviços Python",
+    "color": "#009688"
+  },
+  {
+    "id": "spring-boot",
+    "name": "Spring Boot",
+    "category": "Backend",
+    "description": "Especialista em Spring Boot: DI, Spring MVC/WebFlux, JPA, transações, config e actuator",
+    "color": "#6DB33F"
+  },
+  {
+    "id": "aspnetcore",
+    "name": "ASP.NET Core",
+    "category": "Backend",
+    "description": "Especialista em ASP.NET Core: minimal APIs, controllers, middlewares, EF Core, DI e auth",
+    "color": "#512BD4"
+  },
+  {
+    "id": "rails",
+    "name": "Ruby on Rails",
+    "category": "Backend",
+    "description": "Especialista em Rails: MVC, Active Record, migrations, jobs, Hotwire e convenções",
+    "color": "#D30001"
+  },
+  {
+    "id": "laravel",
+    "name": "Laravel",
+    "category": "Backend",
+    "description": "Especialista em Laravel: Eloquent, migrations, rotas, filas, validação e Artisan",
+    "color": "#FF2D20"
+  },
+  {
+    "id": "grpc",
+    "name": "gRPC e Protobuf",
+    "category": "Backend",
+    "description": "Especialista em gRPC: contratos .proto, evolução de schema, streaming, deadline e interoperabilidade",
+    "color": "#244C5A"
+  },
+  {
+    "id": "rest-api-design",
+    "name": "Design de APIs REST",
+    "category": "Backend",
+    "description": "Especialista em APIs REST: recursos, semântica HTTP, paginação, versionamento e idempotência",
+    "color": "#10A37F"
+  },
+  {
+    "id": "microservices",
+    "name": "Microsserviços",
+    "category": "Backend",
+    "description": "Especialista em microsserviços: fronteiras de domínio, comunicação, resiliência e dados distribuídos",
+    "color": "#6366F1"
+  },
+  {
+    "id": "event-driven",
+    "name": "Arquitetura Orientada a Eventos",
+    "category": "Backend",
+    "description": "Especialista em event-driven: domain events, entrega garantida, outbox, idempotência e schema evolution",
+    "color": "#F97316"
+  },
+  {
+    "id": "message-queues",
+    "name": "Filas e Mensageria",
+    "category": "Backend",
+    "description": "Especialista em Kafka, RabbitMQ e SQS: throughput, ack, DLQ, ordem e backpressure",
+    "color": "#EC4899"
+  },
+  {
+    "id": "auth-oauth2",
+    "name": "Autenticação e OAuth2",
+    "category": "Backend",
+    "description": "Especialista em autenticação: OAuth2/OIDC, JWT, sessões, MFA, RBAC/ABAC e gestão de segredos",
+    "color": "#8B5CF6"
+  },
+  {
+    "id": "openapi-docs",
+    "name": "OpenAPI e Documentação de API",
+    "category": "Backend",
+    "description": "Especialista em OpenAPI 3.1: contratos, exemplos, segurança, geração de clientes e testes de contrato",
+    "color": "#85EA2D"
+  },
+  {
+    "id": "sql",
+    "name": "SQL",
+    "category": "Dados",
+    "description": "Especialista em SQL: modelagem relacional, joins, agregações, CTEs, índices e otimização",
+    "color": "#E38C00"
+  },
+  {
+    "id": "postgresql",
+    "name": "PostgreSQL",
+    "category": "Dados",
+    "description": "Especialista em PostgreSQL: MVCC, índices, JSONB, particionamento, vacuum e alta disponibilidade",
+    "color": "#336791"
+  },
+  {
+    "id": "mysql-mariadb",
+    "name": "MySQL e MariaDB",
+    "category": "Dados",
+    "description": "Especialista em MySQL/MariaDB: InnoDB, índices, EXPLAIN, charset, replicação e migrations",
+    "color": "#00758F"
+  },
+  {
+    "id": "sqlite",
+    "name": "SQLite",
+    "category": "Dados",
+    "description": "Especialista em SQLite: arquivo único, WAL, concorrência, PRAGMAs, FTS e embedded",
+    "color": "#003B57"
+  },
+  {
+    "id": "mongodb",
+    "name": "MongoDB",
+    "category": "Dados",
+    "description": "Especialista em MongoDB: modelagem de documentos, índices, aggregation pipeline e consistência",
+    "color": "#47A248"
+  },
+  {
+    "id": "redis",
+    "name": "Redis",
+    "category": "Dados",
+    "description": "Especialista em Redis: estruturas de dados, cache, TTL, locks, pub/sub e persistência",
+    "color": "#DC382D"
+  },
+  {
+    "id": "elasticsearch",
+    "name": "Elasticsearch e Busca",
+    "category": "Dados",
+    "description": "Especialista em busca: Elasticsearch/OpenSearch, analyzers, mapeamentos, relevância e indexing",
+    "color": "#FEC514"
+  },
+  {
+    "id": "data-engineering",
+    "name": "Engenharia de Dados",
+    "category": "Dados",
+    "description": "Especialista em pipelines de dados: ETL/ELT, modelagem dimensional, orquestração e qualidade",
+    "color": "#1E6091"
+  },
+  {
+    "id": "apache-spark",
+    "name": "Apache Spark",
+    "category": "Dados",
+    "description": "Especialista em Spark: RDD/DataFrame, partições, shuffle, tuning, Structured Streaming e Delta",
+    "color": "#E25A1C"
+  },
+  {
+    "id": "machine-learning",
+    "name": "Machine Learning",
+    "category": "Dados",
+    "description": "Especialista em ML: features, validação, treino, avaliação, sobreajuste e deploy de modelos",
+    "color": "#8E44AD"
+  },
+  {
+    "id": "llm-engineering",
+    "name": "Engenharia de LLM e Agentes",
+    "category": "Dados",
+    "description": "Especialista em aplicações com LLMs: prompts, RAG, tool calling, avaliação, custo e segurança",
+    "color": "#A855F7"
+  },
+  {
+    "id": "data-visualization",
+    "name": "Visualização de Dados",
+    "category": "Dados",
+    "description": "Especialista em visualização: escolha de gráficos, escalas, cores acessíveis e storytelling",
+    "color": "#17A2B8"
+  },
+  {
+    "id": "docker",
+    "name": "Docker",
+    "category": "Infra",
+    "description": "Especialista em Docker: imagens multilayer, Compose, segurança, cache de build e runtime",
+    "color": "#2496ED"
+  },
+  {
+    "id": "kubernetes",
+    "name": "Kubernetes",
+    "category": "Infra",
+    "description": "Especialista em Kubernetes: workloads, networking, recursos, probes, Helm e segurança",
+    "color": "#326CE5"
+  },
+  {
+    "id": "terraform",
+    "name": "Terraform e IaC",
+    "category": "Infra",
+    "description": "Especialista em Terraform: módulos, state, plan, workspaces, drift e gestão de segredos",
+    "color": "#7B42BC"
+  },
+  {
+    "id": "ansible",
+    "name": "Ansible",
+    "category": "Infra",
+    "description": "Especialista em Ansible: playbooks, idempotência, inventário, roles, vault e provisionamento",
+    "color": "#EE0000"
+  },
+  {
+    "id": "ci-cd",
+    "name": "CI/CD",
+    "category": "Infra",
+    "description": "Especialista em pipelines: GitHub Actions, GitLab CI, caches, artefatos, segurança e deploy",
+    "color": "#2088FF"
+  },
+  {
+    "id": "linux-bash",
+    "name": "Linux e Bash",
+    "category": "Infra",
+    "description": "Especialista em Linux e shell scripting: processos, permissões, systemd, automação e robustez",
+    "color": "#4EAA25"
+  },
+  {
+    "id": "powershell",
+    "name": "PowerShell",
+    "category": "Infra",
+    "description": "Especialista em PowerShell: cmdlets, pipeline de objetos, módulos, erro e automação Windows",
+    "color": "#5391FE"
+  },
+  {
+    "id": "nginx",
+    "name": "Nginx",
+    "category": "Infra",
+    "description": "Especialista em Nginx: reverse proxy, TLS, cache, load balancing, rate limit e ajustes",
+    "color": "#009639"
+  },
+  {
+    "id": "observability",
+    "name": "Observabilidade",
+    "category": "Infra",
+    "description": "Especialista em observabilidade: logs, métricas, traces, SLOs, alertas e diagnóstico",
+    "color": "#E6522C"
+  },
+  {
+    "id": "aws",
+    "name": "AWS",
+    "category": "Cloud",
+    "description": "Especialista em AWS: arquitetura, IAM, VPC, EC2/ECS/EKS, serverless, persistência e custo",
+    "color": "#FF9900"
+  },
+  {
+    "id": "azure",
+    "name": "Azure",
+    "category": "Cloud",
+    "description": "Especialista em Azure: Entra ID, RBAC, VNet, AKS, App Service, storage e Azure DevOps",
+    "color": "#0078D4"
+  },
+  {
+    "id": "gcp",
+    "name": "Google Cloud (GCP)",
+    "category": "Cloud",
+    "description": "Especialista em GCP: IAM, VPC, GKE, Cloud Run, BigQuery, Pub/Sub e arquitetura multi-região",
+    "color": "#4285F4"
+  },
+  {
+    "id": "unit-testing",
+    "name": "Testes Unitários",
+    "category": "Qualidade",
+    "description": "Especialista em testes unitários: isolamento, mocks, AAA, propriedades e cobertura útil",
+    "color": "#22C55E"
+  },
+  {
+    "id": "e2e-testing",
+    "name": "Testes End-to-End",
+    "category": "Qualidade",
+    "description": "Especialista em testes E2E: Playwright/Cypress, cenários críticos, estabilidade e paralelismo",
+    "color": "#16A34A"
+  },
+  {
+    "id": "code-review",
+    "name": "Revisão de Código",
+    "category": "Qualidade",
+    "description": "Especialista em code review: correção, arquitetura, segurança, legibilidade e feedback construtivo",
+    "color": "#0EA5E9"
+  },
+  {
+    "id": "architecture-ddd",
+    "name": "Arquitetura e DDD",
+    "category": "Qualidade",
+    "description": "Especialista em arquitetura de software e DDD: domínio, bounded contexts, hexagonal e clean architecture",
+    "color": "#8B5A2B"
+  },
+  {
+    "id": "clean-code-refactoring",
+    "name": "Código Limpo e Refatoração",
+    "category": "Qualidade",
+    "description": "Especialista em refatoração segura: legibilidade, decomposição, eliminação de duplicação e dívida técnica",
+    "color": "#64748B"
+  },
+  {
+    "id": "performance-profiling",
+    "name": "Perfilamento e Otimização",
+    "category": "Qualidade",
+    "description": "Especialista em performance: medição, profiling, gargalos, algoritmos, alocação e memoização",
+    "color": "#F97316"
+  },
+  {
+    "id": "appsec",
+    "name": "Segurança de Aplicações (AppSec)",
+    "category": "Qualidade",
+    "description": "Especialista em AppSec: threat modeling, OWASP, SAST/DAST, supply chain e revisão de código",
+    "color": "#B91C1C"
+  },
+  {
+    "id": "cryptography",
+    "name": "Criptografia Aplicada",
+    "category": "Qualidade",
+    "description": "Especialista em criptografia aplicada: algoritmos modernos, TLS, hashing, KMS, assinatura e gestão de chaves",
+    "color": "#7C3AED"
+  },
+  {
+    "id": "git-workflow",
+    "name": "Git e Fluxo de Trabalho",
+    "category": "Qualidade",
+    "description": "Especialista em Git: branches, commits atômicos, rebase, bisect, hooks e recuperação de histórico",
+    "color": "#F05032"
+  },
+  {
+    "id": "technical-writing",
+    "name": "Documentação Técnica",
+    "category": "Qualidade",
+    "description": "Especialista em documentação técnica: README, ADR, API docs, guias, Diataxis e clareza",
+    "color": "#0D9488"
+  },
+  {
+    "id": "embedded-systems",
+    "name": "Sistemas Embarcados",
+    "category": "Especialidades",
+    "description": "Especialista em embarcados: microcontroladores, RTOS, periféricos, interrupções e baixo consumo",
+    "color": "#C0392B"
+  },
+  {
+    "id": "react-native",
+    "name": "React Native",
+    "category": "Especialidades",
+    "description": "Especialista em React Native: componentes nativos, navegação, performance, bridge/JSI e builds mobile",
+    "color": "#61DAFB"
+  },
+  {
+    "id": "flutter",
+    "name": "Flutter",
+    "category": "Especialidades",
+    "description": "Especialista em Flutter/Dart: widget tree, layout, estado, renderização, plataformas e testes",
+    "color": "#02569B"
+  },
+  {
+    "id": "game-development",
+    "name": "Desenvolvimento de Jogos",
+    "category": "Especialidades",
+    "description": "Especialista em jogos: game loop, física, ECS, renderização 2D/3D, input e otimização",
+    "color": "#E11D48"
+  },
+  {
+    "id": "solidity-blockchain",
+    "name": "Solidity e Contratos Inteligentes",
+    "category": "Especialidades",
+    "description": "Especialista em Solidity e Web3: EVM, segurança de contratos, gas, testes e auditoria",
+    "color": "#AA6746"
+  },
+  {
+    "id": "concurrency-async",
+    "name": "Concorrência e Assíncrono",
+    "category": "Especialidades",
+    "description": "Especialista em concorrência: threads, async/await, locks, race conditions, backpressure e cancelamento",
+    "color": "#14B8A6"
+  }
+]
